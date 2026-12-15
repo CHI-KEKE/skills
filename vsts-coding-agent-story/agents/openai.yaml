@@ -1,0 +1,4 @@
+interface:
+  display_name: "VSTS Coding Agent User Story"
+  short_description: "Create VSTS User Stories ready for agent dispatch"
+  default_prompt: "Use $vsts-coding-agent-story to create a VSTS User Story for this coding task."
