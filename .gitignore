@@ -3,3 +3,4 @@
 *.bak
 __pycache__/
 *.pyc
+/nine1-project-template/scripts/scaffold.ps1
