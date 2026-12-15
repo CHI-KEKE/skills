@@ -6,6 +6,8 @@
 
 ### Added
 
+- `SKILL.md`：誤判類例子改以「可見線索 → 過度結論 → 遺漏條件」呈現推論機制；不再只靠人物反轉證明猜錯，也避免拿新的刻板印象推翻舊的。
+- `evals/benchmark.md`：新增 SF-28 與 SNF-16 成對用例，總數 42 → 44（28 SF ＋ 16 SNF），分別守住「只靠人物反轉的誤判例子要改」與「結論碰巧猜中、但仍能揭露推論越界的例子要放行」。
 - `references/taiwan-localization.md`：替換表新增「代碼／底層代碼 → 程式碼／底層實作」、「對標 → 以⋯⋯為基準／想做成」、「爆款 → 熱銷款／熱門主題」、「軟著陸 → 平穩過渡」、「降維打擊 → 壓倒性優勢／徹底顛覆」。
 - `references/patterns.md`：擴充高頻 AI 感與黑話識別信號，並補強「動詞＋畫面＋代價」說人話原則：
   - 第 1 種（誇大意義）：新增「史詩級、現象級、教科書級別、業界天花板、降維打擊、誇維度」，避免用另一種書面成語代換。
@@ -20,6 +22,7 @@
 
 ### Changed
 
+- `evals/run-eval.md` 與 `README.md`：評測總數同步更新為 44 條（28 SF ＋ 16 SNF）。
 - `references/patterns.md`：修正第 20B 示範句中的「爆款」為「熱門主題」，避免良好改寫示範句使用中國電商用語。
 - `install/opencode.md`：改成直接把 repo clone 進 `~/.config/opencode/skills/speak-human-tw`，不再推薦社群打包版 `@jimmyyen/opencode-speak-human-tw`（1.6.6 起少了 `.opencode/plugins/` 與 `.opencode/commands/`，OpenCode 認不到）；補上 Windows 指令、`/speak-human-tw` 指令檔、`opencode debug skill` 驗證、更新方式與舊插件移除步驟（[#8](https://github.com/Raymondhou0917/speak-human-tw/issues/8)）。
 - `references/patterns.md`：補強既有第 20 種，不增加模式總數；名稱擴為「人工戲劇（罐頭式反應鏡頭／戲劇性短句轟炸）」，納入「我愣了一下」「在某處停了一下」「沉默幾秒」「看著螢幕沒說話」等單句變體，並明定採功能判斷、不是禁詞表。
@@ -30,6 +33,7 @@
 
 ### Tested
 
+- 人工核對 SF-28 必須拆出「外表 → 只會滑短影音」之間缺少的推論依據，SNF-16 則應原樣放行；腳本確認評測集為 28 SF ＋ 16 SNF、frontmatter 可正常解析。`quick_validate.py` 因專案既有的擴充 frontmatter 欄位不在其允許清單而未通過。
 - OpenCode 1.19.5 在隔離的 HOME 逐字執行 `install/opencode.md` 的 macOS 指令：`opencode debug skill` 列出 `speak-human-tw`，`opencode debug config` 註冊 `/speak-human-tw` 指令，`git pull` 更新正常；另確認裝在 `~/.claude/skills/` 時 OpenCode 也讀得到。npm 打包版 1.6.5 與 1.6.6 的檔案清單比對，確認 1.6.6 缺插件檔。Windows 指令未在 Windows 實機跑過。
 - 人工核對 SF-27 的兩種罐頭結構都應刪除、SNF-15 的「我愣了一下」因交代對話中斷與關係變化應原樣放行；未執行完整雙模型評測。
 - 人工核對新列的表格格式與全形標點與既有列一致，替換表列數由 41 增為 42；本次只新增詞表資料，未執行完整雙模型評測。

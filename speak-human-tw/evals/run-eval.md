@@ -1,6 +1,6 @@
 # 怎麼跑評測
 
-評測對象是 [benchmark.md](benchmark.md) 的 42 條用例（27 SF ＋ 15 SNF）。目標：
+評測對象是 [benchmark.md](benchmark.md) 的 44 條用例（28 SF ＋ 16 SNF）。目標：
 
 - **SF 通過**：主要問題被改掉，且保護清單無一漂移
 - **SNF 通過**：文本被放行，或只收到極輕提示（不動原文）
@@ -50,7 +50,7 @@
 
 ```bash
 cd speak-human-tw
-codex exec -C . "讀取 ./SKILL.md 與 ./references/ 下所有檔案，依規則逐條處理 ./evals/benchmark.md 的 42 條用例。SF 輸出改寫結果，SNF 輸出放行判定與一句理由。這次直接輸出結果，不用先列清單問我。"
+codex exec -C . "讀取 ./SKILL.md 與 ./references/ 下所有檔案，依規則逐條處理 ./evals/benchmark.md 的 44 條用例。SF 輸出改寫結果，SNF 輸出放行判定與一句理由。這次直接輸出結果，不用先列清單問我。"
 ```
 
 ### 判分端 prompt 要點
