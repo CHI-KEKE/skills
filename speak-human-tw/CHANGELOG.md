@@ -34,6 +34,7 @@
 
 ### Tested
 
+- 人工核對技術說明規範的八項原則、參考導航與檔案連結；frontmatter 可正常解析。`quick_validate.py` 仍因專案既有的擴充 frontmatter 欄位不在允許清單而未通過，錯誤與既有紀錄相同。
 - 人工核對 SF-28 必須拆出「外表 → 只會滑短影音」之間缺少的推論依據，SNF-16 則應原樣放行；腳本確認評測集為 28 SF ＋ 16 SNF、frontmatter 可正常解析。`quick_validate.py` 因專案既有的擴充 frontmatter 欄位不在其允許清單而未通過。
 - OpenCode 1.19.5 在隔離的 HOME 逐字執行 `install/opencode.md` 的 macOS 指令：`opencode debug skill` 列出 `speak-human-tw`，`opencode debug config` 註冊 `/speak-human-tw` 指令，`git pull` 更新正常；另確認裝在 `~/.claude/skills/` 時 OpenCode 也讀得到。npm 打包版 1.6.5 與 1.6.6 的檔案清單比對，確認 1.6.6 缺插件檔。Windows 指令未在 Windows 實機跑過。
 - 人工核對 SF-27 的兩種罐頭結構都應刪除、SNF-15 的「我愣了一下」因交代對話中斷與關係變化應原樣放行；未執行完整雙模型評測。
