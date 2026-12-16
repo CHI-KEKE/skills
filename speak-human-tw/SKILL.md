@@ -1,6 +1,6 @@
 ---
 name: speak-human-tw
-version: 1.4.17
+version: 1.4.18
 description: |
   「說人話」：繁體中文的去 AI 味改寫 skill。審查與改寫文字，去除 AI 味道、校正中國用語與半形標點，讓文字讀起來像真人寫的。
   觸發時機：用戶說「去 AI 味」「說人話」「這段好 AI」「改自然一點」「幫我潤稿去掉 AI 感」「校對一下再發」，或要求檢查電子報、社群貼文、銷售頁、課程文案、客服回信、簡報、公告、Email 等對外文字的語感。
@@ -8,10 +8,11 @@ description: |
 user-invocable: true
 maturity: governed
 review_cadence: quarterly
-last-updated: 2026-12-15
+last-updated: 2026-12-16
 author: Raymond Hou
 tags: [writing, proofreading, zh-tw, de-ai, humanizer]
 changelog:
+  - "1.4.18 (2026-12-16): 補上技術說明的資訊編排規範：刪除空轉導語與預設讀者反應，先交代關係再展開細節，區分不同分類維度，並在精簡時保留原始事實與判斷。"
   - "1.4.17 (2026-12-15): 誤判類例子改以可見線索、過度結論與遺漏條件呈現推論機制；避免只靠人物反轉證明猜錯，或拿新的刻板印象推翻舊的。"
   - "1.4.16 (2026-12-11): 技術文章以作者的具體操作與單一問題推進；先回答再解釋，刪除預設感受與重複類比，讓替代方案承接疑問，並保留作者對現況的判斷。"
   - "1.4.15 (2026-12-08): 撰稿與潤稿時禁止自行加入『聽起來很順』一類沒有事實或判斷的氣氛評語與過場句；交稿前檢查並刪除，必要時改寫成具體依據或問題。"
@@ -149,6 +150,8 @@ license: MIT
 
 模式優先、詞表兜底：遇到沒列出的新說法，先問它屬於哪一類既有模式，不要求逐詞命中。
 
+處理技術文章、設計文件、API 說明或事故分析時，另外讀取 [技術說明的資訊編排](references/technical-writing.md)。它處理的不是單一禁用詞，而是段落負載、關係順序、分類維度與精簡後的資訊保真。
+
 **禁止換湯不換藥**：刪掉一句空話後不得補上同族的另一句空話（刪「標誌著」不能補「象徵著」；刪「賦能」不能補「加值」）。
 
 ### 5. 保真回讀
@@ -269,6 +272,7 @@ license: MIT
 - 保護清單與誤殺防護：[references/protected-list.md](references/protected-list.md)
 - 分場景 before/after 全文示範：[references/examples.md](references/examples.md)
 - 人味正向目標：[references/humanize.md](references/humanize.md)
+- 技術文章的資訊編排與精簡：[references/technical-writing.md](references/technical-writing.md)
 - 評測用例與跑法：[evals/benchmark.md](evals/benchmark.md)、[evals/run-eval.md](evals/run-eval.md)
 
 ## 邊界提醒
