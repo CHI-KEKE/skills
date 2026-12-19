@@ -53,7 +53,8 @@ git clone https://github.com/Raymondhou0917/speak-human-tw.git skills/speak-huma
 Codex 支援 `~/.codex/skills/` 的環境（依版本而定），直接 clone 進去：
 
 ```bash
-git clone https://github.com/Raymondhou0917/speak-human-tw.git ~/.codex/skills/speak-human-tw
+mkdir -p ~/.codex/skills/article
+git clone https://github.com/Raymondhou0917/speak-human-tw.git ~/.codex/skills/article/speak-human-tw
 ```
 
 裝完開新 session，說「用 speak-human-tw 幫我改這段」驗證是否命中。

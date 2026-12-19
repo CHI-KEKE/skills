@@ -46,7 +46,7 @@ comments :
 
 - `{% note info/warning/danger/success %}...{% endnote %}`：內建提示框，適合不需要客製設計的場合。
 - `{% btn 'url', label, icon %}`：連結按鈕。
-- Mermaid：直接寫 \`\`\`mermaid 區塊即可渲染 flowchart / sequenceDiagram / timeline 等圖表。
+- Mermaid：此站的文章若直接使用 \`\`\`mermaid 程式碼區塊，產出的頁面可能把 `flowchart TD` 等語法當成程式碼顯示。需要顯示圖表時，使用站點支援的 `{% mermaid %}` 與 `{% endmermaid %}` 包住圖表定義；寫完以 `hexo generate` 的實際輸出及瀏覽器畫面確認，不只檢查 Markdown 原稿。其他 Hexo 站點先確認已安裝的 Mermaid tag plugin 與主題設定，再選擇相容語法。
 
 ## ⚠ Mermaid 常見語法陷阱：避免使用易衝突節點寫法
 
