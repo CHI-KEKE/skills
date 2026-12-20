@@ -70,7 +70,7 @@ Assign a confidence score (0.0-1.0) to each major finding based on evidence stre
 
 ### 5. Output Generation
 
-Generate **two files** in `C:\Users\Allen Lin\Desktop\Tool.dev_ingit\tools.dev\AI_tools\writing-style` (create the directory if needed), unless the user explicitly requests a different destination:
+Generate **two files** in the current working directory:
 
 #### `{source}-style-profile.json`
 

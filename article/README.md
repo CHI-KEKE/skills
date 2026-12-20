@@ -1,21 +1,25 @@
 # Article skills 使用流程
 
-這個資料夾收錄文章編排、技術分析、圖解、Hexo 排版與文字潤飾的 skills。以下是建立或重整 **Hexo 技術文章**時的選用順序；每一步依素材與輸出形式決定是否需要，不要求每篇文章都啟用全部 skills。
+這個資料夾收錄技術文章與心得文章的編輯流程，以及兩類共用的文章編排、圖解、Hexo 排版與文字潤飾 skills。先選適合題材的編輯流程，再按素材與交付形式搭配工具。
 
 ## Hexo 技術文章流程
 
 | 順序 | Skill | 這一步的產出 |
 | --- | --- | --- |
 | 1. 查證內容 | [`tech-analysis`](tech-analysis/SKILL.md) | 需要從程式碼分析時，確認入口、執行鏈路、條件分支、狀態、例外及再次觸發的來源。已有可靠素材時可略過程式碼探索。 |
-| 2. 安排閱讀順序 | [`article-structure-editor`](article-structure-editor/SKILL.md) | 確定文章要回答的問題，安排總覽、案例、證據、機制與方案。每個案例的時間軸與證據放在該案例附近。 |
+| 2. 規劃技術文章 | [`technical-article-editor`](technical-article-editor/SKILL.md) | 按讀者要回答的問題規劃 tabs；有跨服務關係時，在總覽放架構圖，再依章節拆出必要的服務關係圖。 |
 | 3. 選擇圖解 | [`doc-diagram-optimizer`](doc-diagram-optimizer/SKILL.md) | 依分支、先後、狀態、跨系統互動或比較關係選圖。一張圖回答一個主要問題，圖上的箭頭必須有素材或程式碼支持。 |
-| 4. 製作 Hexo 文章 | [`hexo-article-creator`](hexo-article-creator/SKILL.md) | 寫入 `source/_posts/**/*.md`，依內容需要使用 tabs、圖表與既有視覺元件，並同步純文字版本。既有文章沿用原本視覺風格。 |
+| 4. 製作 Hexo 文章 | [`hexo-article-creator`](hexo-article-creator/SKILL.md) | 確認整體風格與逐段呈現方案後，寫入 `source/_posts/**/*.md`，依方案使用 tabs、圖表與視覺元件，並同步純文字版本。 |
 | 5. 回讀文字 | [`speak-human-tw`](speak-human-tw/SKILL.md) | 刪除空轉導語、重複結論與不增加資訊的解釋；保留事實、條件、例外與作者原意。依該 skill 的確認流程處理改稿。 |
 | 6. 驗證結果 | [`hexo-article-creator`](hexo-article-creator/SKILL.md) | 執行 Hexo 建置，檢查產出的 HTML 與瀏覽器畫面，包括各 tab、Mermaid 圖、桌面與手機版、純文字內容；任務包含部署時再核對線上版本。 |
 
 順序的核心是 **先查證，再編排，最後畫圖與排版**。例如說明兩個獨立 Job 時，先找出誰建立 Task、誰執行 Task、失敗後由哪個機制再次觸發，才畫重試箭頭。文章完成前可以回到前一步修正，但不能以圖面看起來順暢為由補出未查證的流程。
 
-新文章若尚未定調，先確認讀者、用途、素材及視覺方向；使用者已提供，或正在修改有既定風格的文章，就沿用已知資訊，不重複詢問。分頁、卡片及圖表都由內容關係決定，沒有固定數量。
+新文章若尚未定調，先確認讀者、用途、素材及視覺方向。既有文章先盤點原有風格，依 Hexo skill 確認是否沿用及逐段呈現方案；本次工作已確認的選擇可直接沿用。分頁、卡片及圖表都由內容關係決定，沒有固定數量。
+
+## 心得文章流程
+
+觀後感、閱讀心得與個人散文使用 [`reflective-essay-editor`](reflective-essay-editor/SKILL.md)。正文第一句用直擊核心的問句或陳述句，接著讓作品細節、場景與個人反思沿同一條閱讀線推進。篇幅長時用普通小標，Hexo 版也維持連續正文，不分 tabs，預設只新增正式版。
 
 ## 這次 2C2P 退款文章的七項經驗
 
